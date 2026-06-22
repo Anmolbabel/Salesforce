@@ -1,0 +1,16 @@
+<template>
+    <lightning-tabset variant="vertical">
+        <lightning-tab label="Dashboard">
+            <div class="slds-p-around_medium">
+                <canvas lwc:dom="manual" class="chart"></canvas>
+            </div>
+        </lightning-tab>
+        <lightning-tab label="List">
+            <lightning-datatable
+                key-field="id"
+                data={data}
+                columns={columns}>
+        </lightning-datatable>
+        </lightning-tab>
+    </lightning-tabset>
+</template>

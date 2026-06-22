@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject>
+    <pluralLabel>VSCodeObjs</pluralLabel>
+    <fullName>VSCodeObj__c</fullName>
+    <description>Test for making object with sf cli and vs code</description>
+    <nameField>
+        <label>VSCodeObjs Name</label>
+        <type>AutoNumber</type>
+        <displayFormat>VSCodeObj-{0000}</displayFormat>
+    </nameField>
+    <enableHistory>true</enableHistory>
+    <enableActivities>true</enableActivities>
+    <enableSearch>true</enableSearch>
+    <enableFeeds>true</enableFeeds>
+    <enableReports>true</enableReports>
+    <enableBulkApi>true</enableBulkApi>
+    <enableSharing>true</enableSharing>
+    <enableStreamingApi>true</enableStreamingApi>
+    <sharingModel>ReadWrite</sharingModel>
+    <label>VSCodeObj</label>
+    <deploymentStatus>Deployed</deploymentStatus>
+</CustomObject>

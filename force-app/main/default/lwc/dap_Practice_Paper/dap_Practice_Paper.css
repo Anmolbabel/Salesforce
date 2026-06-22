@@ -1,0 +1,31 @@
+.textParent .textformat input{
+    border-radius: 5px;
+    display:block;
+    background-color: aliceblue;
+    width: 100%;
+}
+
+.textParent .textformat label{
+    font-weight: 600;
+}
+
+.textParent .textformat{
+    margin-right: 50px;
+}
+
+.textParent{
+    display: flex;
+    background-color: aquamarine;
+}
+
+.textParent .buttonformat button{
+    background-color: aqua;
+    width: 100px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.textParent .buttonformat button:hover{
+    background-color: rgba(0, 251, 251, 0.49);
+    border-color: rgba(0, 0, 0, 0.562);
+}

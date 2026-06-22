@@ -1,0 +1,77 @@
+<template>
+    <div class="filterBox" style="display: flex; justify-content:space-evenly">
+        <span>State : <input type="text" onchange={handleStateInput}></span>
+        <span>City : <input type="text" onchange={handleCityInput}></span>
+        <span>Email : <input type="text" onchange={handleEmailInput}></span>
+    </div>
+    <lightning-button 
+    variant="brand"
+    class="slds-p-left_xx-large slds-p-right_xx-large slds-m-top_medium slds-align_absolute-center"
+    style="width: 100px;"
+      label="Search" 
+      onclick={handleSearch} 
+    ></lightning-button>
+    <div class="bodyContainer slds-m-top_medium">
+        <template lwc:if={gridData}>
+            <lightning-tree-grid
+          columns={gridColumns}
+          data={gridData}
+          expanded-rows={gridExpandedRows}
+           
+           
+          key-field="Id"
+           
+        ></lightning-tree-grid>
+        </template>
+        <template lwc:else>
+            <p>No Data</p>
+        </template>
+    </div>
+
+    <template if:true={openModal}>
+        <section role="dialog" class="slds-modal slds-fade-in-open">
+<div class="slds-modal__container">
+<button class="slds-button slds-button_icon slds-modal__close">
+<svg class="slds-button__icon slds-button__icon_large" aria-hidden="true">
+<use xlink:href="/assets/icons/utility-sprite/svg/symbols.svg#close"></use>
+</svg>
+</button>
+<div class="slds-modal__header">
+<h1  class="slds-modal__title slds-hyphenate" >Create Contact</h1>
+</div>
+<div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+    <template if:true={isEdit}>
+        <lightning-record-edit-form
+          layout-type="Full"
+          object-api-name='Account'
+          record-id={recordId}
+        >
+          
+        </lightning-record-edit-form>
+    </template>
+    <template if:false={isEdit}>
+        <lightning-input-name
+      label="Contact Name"
+      first-name="John"
+      middle-name="Middleton"
+      last-name="Doe"
+      informal-name="Jack"
+      suffix="The 3rd"
+      salutation="Mr."
+      options={salutationOptions} 
+    ></lightning-input-name>
+    <lightning-input 
+      type="text"
+      label="Account Name"
+    ></lightning-input>
+    </template>
+</div>
+<div class="slds-modal__footer">
+<button class="slds-button slds-button_neutral">Cancel</button>
+<button class="slds-button slds-button_brand">Save</button>
+</div>
+</div>
+</section>
+<div class="slds-backdrop slds-backdrop_open" role="presentation"></div>
+    </template>
+</template>

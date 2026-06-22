@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField>
+    <fullName>Project_Name__c</fullName>
+    <type>Text</type>
+    <length>50</length>
+    <inlineHelpText/>
+    <required>false</required>
+    <unique>false</unique>
+    <externalId>false</externalId>
+    <description>For Specifying the project name</description>
+    <label>Project Name</label>
+    <securityClassification>Public</securityClassification>
+</CustomField>

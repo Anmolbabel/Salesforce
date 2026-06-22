@@ -1,0 +1,29 @@
+<template>
+    <div class="slds-grid slds-grid_align-center">
+        <div class="slds-col slds-size_2-of-6">
+            <lightning-card  title={objectName}>
+                <p class="slds-p-horizontal_small">Account Name</p>
+                <lightning-button slot="footer" label="Expand All" onclick={handleExpand}></lightning-button>
+            </lightning-card>        
+        </div>
+    </div>
+    <lightning-accordion allow-multiple-sections-open onsectiontoggle={handleSectionToggle} active-section-name={activeSections}>
+        <lightning-accordion-section name={item.ChildObjectName} label={item.ChildObjectName} for:each={objectRecords} for:item="item" key={item}>
+            <lightning-card  title={item.ChildObjectName}  >
+                <lightning-button label="New" slot="actions"></lightning-button>
+                <div for:each={item.Records} for:item="item2" key={item2}>
+                    <lightning-card >
+                        
+                        <lightning-button-menu alternative-text="Show menu" slot="actions">
+                            <lightning-menu-item label="Edit" value={item2.Id} data-object={item.ChildObjectName} onclick={handleEdit}></lightning-menu-item>
+                            <lightning-menu-item label="Copy Link" value={item2.Id} onclick={handleCopyLink}></lightning-menu-item>
+                        </lightning-button-menu>
+                        <a href = {item2.url} slot="title">{item2.Name}</a>
+                    </lightning-card>
+                    
+                </div>
+                <lightning-button slot="footer" label="View All" value={item.ChildObjectName} onclick={handleView}></lightning-button>
+            </lightning-card>
+        </lightning-accordion-section>
+    </lightning-accordion>
+</template>

@@ -1,0 +1,24 @@
+.profit {
+  color: lightseagreen !important;
+}
+ 
+.loss {
+  color: red !important;
+}
+ 
+.none {
+  color: yellow !important;
+  
+}
+
+.closedWon{
+    color: lightseagreen !important;
+}
+
+.closedLost{
+    color: red !important;
+}
+
+.other{
+    color: yellow !important;
+}

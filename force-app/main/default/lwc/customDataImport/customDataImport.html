@@ -1,0 +1,20 @@
+<template>
+    <input type="file" id="avatar" name="avatar" onchange={handleChange}/>  
+        <template if:true={loading}>
+            <div class="slds-p-around_medium">
+                <lightning-datatable key-field="key"
+                                     hide-checkbox-column
+                                     data={rows}
+                                     columns={columns}></lightning-datatable>
+                <div class="slds-p-around_small slds-align_absolute-center">
+                    <lightning-button variant="neutral"
+                                      label="Cancel"
+                                      title="Cancel" onclick={cancel}
+                                      class="slds-m-left_x-small"></lightning-button>
+                    <lightning-button variant="brand"
+                                      label="Create"
+                                      title="Create" onclick={createAccounts}
+                                      class="slds-m-left_x-small"></lightning-button>
+                </div>
+            </div>
+</template>

@@ -1,0 +1,40 @@
+<template>
+    <lightning-tabset>
+        <lightning-tab key={item} label={item} for:each={categories} for:item="item" onactive={handleActive}>
+            <div class="slds-grid slds-gutters">
+                <div class="slds-col slds-size_4-of-6">
+                    <lightning-input type="text"  placeholder="Search..."></lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-6">
+                    <lightning-button variant="brand" label="Search" onclick={handleClick} class="slds-m-left_x-small"></lightning-button>
+                </div>
+                <div class="slds-col slds-size_1-of-6">
+                    <lightning-button icon-name="utility:zoomout" variant="neutral" label="Filter" onclick={handleClick} class="slds-m-left_x-small"></lightning-button>
+                </div>
+            </div>
+            <div>
+                <h3><b>Selected Filters</b></h3>
+                <lightning-tabset>
+                    <lightning-tab label="News Source" onactive={handleActive}>
+                        <h4>News Source</h4>
+                        <hr>
+                        <lightning-button icon-name="utility:close" variant="neutral" label={obj} onclick={handleClick} class="slds-m-left_x-small" for:each={selectedNewsSource} for:item="obj" key={obj}></lightning-button>
+                    </lightning-tab>
+                    <lightning-tab label="Author" onactive={handleActive}>
+                        <h4>Author</h4>
+                        <hr>
+                        <lightning-button icon-name="utility:close" variant="neutral" label={obj} onclick={handleClick} class="slds-m-left_x-small" for:each={selectedAuthor} for:item="obj" key={obj}></lightning-button>
+                    </lightning-tab>
+                    <lightning-tab label="Date" onactive={handleActive}>
+                        <h4>Date</h4>
+                        <hr>
+                        <lightning-button icon-name="utility:close" variant="neutral" label={obj} onclick={handleClick} class="slds-m-left_x-small" for:each={selectedDate} for:item="obj" key={obj}></lightning-button>
+                    </lightning-tab>
+                </lightning-tabset>
+                
+            </div>
+        </lightning-tab>
+    </lightning-tabset>
+
+
+</template>

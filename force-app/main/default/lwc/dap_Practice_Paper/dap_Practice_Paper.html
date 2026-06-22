@@ -1,0 +1,43 @@
+<template>
+  <div id="searchElement" class="slds-grid slds-wrap">
+    <div class="slds-col slds-size_3-of-12">
+      <lightning-input type="text" label="Enter some text"></lightning-input>
+    </div>
+    <div class="slds-col slds-size_3-of-12">
+      <lightning-input type="text" label="Enter some text"></lightning-input>
+    </div>
+    <div class="slds-col slds-size_3-of-12">
+      <lightning-input type="text" label="Enter some text"></lightning-input>
+    </div>
+    <div class="slds-col slds-size_3-of-12">
+      <lightning-button variant="base" label="Base" title="Looks like a link" class="slds-m-left_x-small" onclick={handleClick}></lightning-button>
+    </div>
+  </div>
+
+
+  <div class="textParent">
+    <div class="textformat">
+      <label for="input">Select Date</label>
+      <input type="text"/>
+    </div>
+    <div class="textformat">
+      <label for="input">Select Date</label>
+      <input type="text"/>
+    </div>
+    <div class="textformat">
+      <label for="input">Select Date</label>
+      <input type="text"/>
+    </div>
+    <div class="buttonformat">
+      <button type="button">Search</button>
+    </div>
+  </div>
+
+
+    <lightning-card  title="Hello">
+        <lightning-button label="New" slot="actions"></lightning-button>
+        <p class="slds-p-horizontal_small">Card Body (custom component)</p>
+        <p slot="footer">Card Footer</p>
+    </lightning-card>
+  <lightning-input type="text" label="Enter some text"></lightning-input>
+</template>
